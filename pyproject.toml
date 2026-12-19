@@ -1,0 +1,25 @@
+[project]
+name = "agentic-workflows"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Shivang", email = "shivangkainth94@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "ipykernel>=7.4.0",
+    "langchain>=1.7.0",
+    "langchain-openai>=1.8.11",
+    "langgraph>=1.3.5",
+    "langsmith>=0.18.0",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+agentic-workflows = "agentic_workflows:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
